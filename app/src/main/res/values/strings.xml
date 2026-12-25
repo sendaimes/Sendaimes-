@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">قطع غيار</string>
+    <string name="app_subtitle">سوق قطع غيار السيارات</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_search">البحث</string>
+    <string name="nav_orders">طلباتي</string>
+    <string name="nav_profile">حسابي</string>
+    <string name="currency_dzd">د.ج</string>
+    <string name="request_missing_part">اطلب قطعة غير متوفرة</string>
+    <string name="call_seller">اتصال</string>
+    <string name="whatsapp_seller">واتساب</string>
+    <string name="checkout_title">إتمام الطلب والدفع الآمن</string>
+    <string name="sandbox_badge">بوابة دفع تجريبية آمنة • Sandbox</string>
+</resources>

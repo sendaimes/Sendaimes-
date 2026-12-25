@@ -1,0 +1,6 @@
+{
+  "name": "قطع غيار",
+  "description": "سوق قطع غيار السيارات في الجزائر مع البحث الذكي، طلب القطع غير المتوفرة، الدفع الإلكتروني بالذهبية وCIB، وتتبع الطلبات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
